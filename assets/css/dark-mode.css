@@ -1,0 +1,23 @@
+/* Dark Mode Overrides */
+body.dark-mode {
+  --bg-primary: #1A1513;
+  --bg-alternate: #241D1A;
+  --bg-card: #2C2522;
+  --text-primary: #F8F3EE;
+  --text-secondary: #C5BCB6;
+  --border: rgba(255, 251, 248, 0.1);
+  --shadow: rgba(0, 0, 0, 0.3);
+}
+
+body.dark-mode header {
+  background: rgba(26, 21, 19, 0.85);
+}
+
+body.dark-mode .flower-card {
+  box-shadow: 0 10px 35px rgba(0, 0, 0, 0.4);
+}
+
+body.dark-mode .premium-form {
+  background: var(--bg-card);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
+}

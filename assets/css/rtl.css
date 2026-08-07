@@ -1,0 +1,28 @@
+/* RTL Layout Overrides */
+[dir="rtl"] body,
+body.rtl {
+  text-align: right;
+  direction: rtl;
+}
+
+[dir="rtl"] .logo,
+body.rtl .logo {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .nav-right,
+body.rtl .nav-right {
+  flex-direction: row-reverse;
+}
+
+[dir="rtl"] .footer-links a:hover,
+body.rtl .footer-links a:hover {
+  padding-left: 0;
+  padding-right: 5px;
+}
+
+[dir="rtl"] .card-tag,
+body.rtl .card-tag {
+  left: auto;
+  right: 20px;
+}
