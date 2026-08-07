@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Floral Journal & Care Guides | L'Aura Floral Boutique</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23C76B8A' d='M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z'/></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+
+<body>
+  <canvas id="petals-canvas"></canvas>
+  <header>
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z" />
+        </svg>
+        <span>L'Aura Floral</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="home-2.html" class="nav-link">Home 2</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="occasions.html" class="nav-link">Occasions</a>
+        <a href="wedding-flowers.html" class="nav-link">Wedding</a>
+        <a href="seasonal-flowers.html" class="nav-link">Seasonal</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="blog.html" class="nav-link active">Blog</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button id="theme-toggle" class="toggle-btn" title="Toggle Dark/Light Mode"><svg class="sun-icon"
+            viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;">
+            <path
+              d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5S14.76,7,12,7 L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1L2,11c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1S11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0s-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95c-0.39-0.39-1.03-0.39-1.41,0s-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L18.36,16.95z M7.05,18.36l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0l1.06-1.06c0.39-0.39,0.39-1.03,0-1.41S7.44,17.96,7.05,18.36z M19.78,5.99l-1.06-1.06c-0.39-0.39-1.03-0.39-1.41,0s-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L19.78,5.99z" />
+          </svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg></button>
+        <button id="rtl-toggle" class="toggle-btn" title="Toggle RTL Layout">⇄</button>
+        <a href="register.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 11px;">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="inner-hero"
+    style="position: relative; background: linear-gradient(rgba(44, 37, 34, 0.65), rgba(44, 37, 34, 0.65)), url('assets/image/blog-bnr.jpg') no-repeat center center/cover; padding-top: 200px; padding-bottom: 120px; text-align: center; color: #FFFBF8;">
+    <div class="container" style="position: relative; z-index: 10;">
+      <span class="section-tag"
+        style="color: var(--color-accent); border-color: rgba(232, 184, 79, 0.4); background: rgba(232, 184, 79, 0.1);">Journal</span>
+      <h1 style="font-family: var(--font-serif); font-size: 64px; margin-bottom: 16px; color: #FFFBF8;">The Floral
+        Journal</h1>
+      <p style="max-width: 600px; margin: 0 auto; color: #F8F3EE; font-size: 18px;">Read our master florists' care
+        secrets, interior decoration guides, and seasonal trends.</p>
+    </div>
+  </section>
+
+  <!-- Featured Spotlight Section -->
+  <section style="padding: 100px 0 60px 0;">
+    <div class="container">
+      <span class="section-tag">Featured Spotlight</span>
+      <h2 style="font-family: var(--font-serif); margin-bottom: 40px;">Story of the Season</h2>
+      <div
+        style="display: grid; grid-template-columns: 1.2fr 1fr; gap: 60px; align-items: center; background: var(--bg-alternate); border-radius: 24px; overflow: hidden; border: 1px solid var(--border);">
+        <div style="height: 480px; overflow: hidden;">
+          <img src="assets/image/blog3.jpg" alt="Bespoke Floristry"
+            style="width: 100%; height: 100%; object-fit: cover;">
+        </div>
+        <div style="padding: 40px 60px 40px 0;">
+          <span class="section-tag"
+            style="color: var(--color-primary); border-color: var(--color-primary); background: none; margin-bottom: 20px; display: inline-block;">Atelier
+            Diary</span>
+          <h3 style="font-family: var(--font-serif); font-size: 36px; margin-bottom: 20px; line-height: 1.2;">
+            <a href="#" style="transition: var(--transition);" onmouseover="this.style.color='var(--color-primary)';"
+              onmouseout="this.style.color='inherit';">Behind the
+              Bloom: A Day in our Covent Garden Atelier</a>
+          </h3>
+          <p style="color: var(--text-secondary); margin-bottom: 30px; line-height: 1.7;">Step inside the doors of
+            L'Aura Floral. Discover how our master designers select morning market pickings, condition delicate petals,
+            and compose structural symphonies that grace grand boutique venues.</p>
+          <a href="#" class="btn btn-primary">Read Full Story</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog Grid -->
+  <section style="padding: 60px 0 100px 0;">
+    <div class="container">
+      <span class="section-tag">Recent Entries</span>
+      <h2 style="font-family: var(--font-serif); margin-bottom: 40px;">Care &amp; Curation</h2>
+      <div class="editorial-grid">
+        <!-- Post 1 -->
+        <div class="flower-card">
+          <div class="card-img-wrapper">
+            <img src="assets/image/blog1.jpg" alt="Flower Care Tips">
+          </div>
+          <div class="card-content">
+            <span class="section-tag" style="margin-bottom: 10px;">Care Guide</span>
+            <h3 class="card-title"><a href="#">5 Secrets to Extend Bouquet Life</a></h3>
+            <p class="card-desc">Learn the precise temperature and chemical balance required to keep Peonies blooming
+              for weeks.</p>
+            <a href="#" class="btn-text">Read Article</a>
+          </div>
+        </div>
+        <!-- Post 2 -->
+        <div class="flower-card">
+          <div class="card-img-wrapper">
+            <img src="assets/image/blog2.jpg" alt="Wedding Trends">
+          </div>
+          <div class="card-content">
+            <span class="section-tag" style="margin-bottom: 10px;">Inspiration</span>
+            <h3 class="card-title"><a href="#">Wedding Tablescape Trends for 2026</a></h3>
+            <p class="card-desc">A deep dive into organic structures, trailing branches, and custom luxury lighting
+              setups.</p>
+            <a href="#" class="btn-text">Read Article</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter Circular Section -->
+  <section style="background: var(--bg-alternate); padding: 100px 0; border-top: 1px solid var(--border);">
+    <div class="container" style="text-align: center; max-width: 800px;">
+      <span class="section-tag">The Floral Circular</span>
+      <h2 style="font-family: var(--font-serif); font-size: 40px; margin-bottom: 16px;">Subscribe for Atelier Notes</h2>
+      <p style="color: var(--text-secondary); margin-bottom: 40px; font-size: 16px;">Receive early notifications of rare
+        seasonal arrivals, masterclass reservation openings, and exclusive luxury guides once every month.</p>
+
+      <form onsubmit="event.preventDefault(); alert('Thank you for subscribing to the circular!');"
+        style="display: flex; gap: 12px; justify-content: center; max-width: 500px; margin: 0 auto;">
+        <input type="email" placeholder="Your email address" required
+          style="flex: 1; padding: 14px 20px; border-radius: 40px; border: 1px solid var(--border); background: var(--bg-card); color: var(--text-primary); font-family: var(--font-sans); font-size: 14px; outline: none; transition: var(--transition);"
+          onfocus="this.style.borderColor='var(--color-primary)'" onblur="this.style.borderColor='var(--border)'">
+        <button type="submit" class="btn btn-primary" style="padding: 14px 28px;">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom: 20px; color: #FFFBF8;">
+            <svg viewBox="0 0 24 24"
+              style="fill: #FFFBF8; width: 28px; height: 28px; margin-right: 12px; vertical-align: middle;">
+              <path
+                d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z" />
+            </svg>
+            <span>L'Aura Floral</span>
+          </div>
+          <p>Experience the finest curated blossoms and premium gifts arranged by floral master designers.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="shop.html">Shop Collection</a></li>
+            <li><a href="wedding-flowers.html">Wedding &amp; Events</a></li>
+            <li><a href="subscriptions.html">Flower Subscriptions</a></li>
+            <li><a href="seasonal-flowers.html">Seasonal Arrivals</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Boutique Info</h4>
+          <ul>
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="blog.html">Floral Journal</a></li>
+            <li><a href="contact.html">Bespoke Orders</a></li>
+            <li><a href="faq.html">Delivery &amp; Care FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="login.html">My Account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 L'Aura Floral. ThemeForest Elite Premium Template.</span>
+        <span>Made with love and passion.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>

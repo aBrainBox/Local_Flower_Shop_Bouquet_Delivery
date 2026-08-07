@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bespoke Enquiries & Contact | L'Aura Floral Boutique</title>
+  <link rel="icon" type="image/svg+xml"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'><path fill='%23C76B8A' d='M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z'/></svg>">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <link rel="stylesheet" href="assets/css/dark-mode.css">
+  <link rel="stylesheet" href="assets/css/rtl.css">
+</head>
+
+<body>
+  <canvas id="petals-canvas"></canvas>
+  <header>
+    <div class="nav-wrapper">
+      <a href="index.html" class="logo">
+        <svg viewBox="0 0 24 24">
+          <path
+            d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 12,22A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z" />
+        </svg>
+        <span>L'Aura Floral</span>
+      </a>
+      <nav class="nav-menu">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="home-2.html" class="nav-link">Home 2</a>
+        <a href="shop.html" class="nav-link">Shop</a>
+        <a href="occasions.html" class="nav-link">Occasions</a>
+        <a href="wedding-flowers.html" class="nav-link">Wedding</a>
+        <a href="seasonal-flowers.html" class="nav-link">Seasonal</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="blog.html" class="nav-link">Blog</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button id="theme-toggle" class="toggle-btn" title="Toggle Dark/Light Mode"><svg class="sun-icon"
+            viewBox="0 0 24 24" style="width: 20px; height: 20px; fill: currentColor;">
+            <path
+              d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5S14.76,7,12,7 L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1L2,11c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1S11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0s-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95c-0.39-0.39-1.03-0.39-1.41,0s-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L18.36,16.95z M7.05,18.36l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0l1.06-1.06c0.39-0.39,0.39-1.03,0-1.41S7.44,17.96,7.05,18.36z M19.78,5.99l-1.06-1.06c-0.39-0.39-1.03-0.39-1.41,0s-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L19.78,5.99z" />
+          </svg><svg class="moon-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round" style="width: 20px; height: 20px;">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg></button>
+        <button id="rtl-toggle" class="toggle-btn" title="Toggle RTL Layout">⇄</button>
+        <a href="register.html" class="btn btn-outline" style="padding: 8px 16px; font-size: 11px;">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- Banner -->
+  <section class="inner-hero"
+    style="position: relative; background: linear-gradient(rgba(44, 37, 34, 0.6), rgba(44, 37, 34, 0.6)), url('assets/image/contact-bnr.jpg') no-repeat center center/cover; padding-top: 200px; padding-bottom: 120px; text-align: center; color: #FFFBF8;">
+    <div class="container" style="position: relative; z-index: 10;">
+      <span class="section-tag"
+        style="color: var(--color-accent); border-color: rgba(232, 184, 79, 0.4); background: rgba(232, 184, 79, 0.1);">Get
+        in Touch</span>
+      <h1 style="font-family: var(--font-serif); font-size: 64px; margin-bottom: 16px; color: #FFFBF8;">Bespoke
+        Enquiries</h1>
+      <p style="max-width: 600px; margin: 0 auto; color: #F8F3EE; font-size: 18px;">Connect with our design advisors or
+        coordinate custom floral installations for your special occasion.</p>
+    </div>
+  </section>
+
+  <!-- Contact Form & Info Grid -->
+  <section style="padding: 100px 0;">
+    <div class="container">
+      <div class="contact-grid" style="display: grid; grid-template-columns: 1fr 1.2fr; gap: 80px; align-items: start;">
+        <!-- Left: Shop Info -->
+        <div class="contact-info">
+          <span class="section-tag">Flagship Atelier</span>
+          <h2 style="font-family: var(--font-serif); margin-bottom: 30px;">Visit Our Sanctuary</h2>
+          <p style="margin-bottom: 30px;">Located in the historic arts district, our physical boutique offers sensory
+            walkthroughs of all daily flower arrivals and custom pottery selections.</p>
+
+          <div style="display: flex; flex-direction: column; gap: 20px; margin-bottom: 40px;">
+            <div>
+              <h4 style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 4px;">Address</h4>
+              <p>742 Rosebud Boulevard, Suite 10, London, UK</p>
+            </div>
+            <div>
+              <h4 style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 4px;">Opening Hours</h4>
+              <p>Monday - Friday: 08:00 AM - 07:00 PM<br>Saturday - Sunday: 09:00 AM - 05:00 PM</p>
+            </div>
+            <div>
+              <h4 style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 4px;">Phone &amp; Email</h4>
+              <p>+44 20 7946 0958<br>atelier@laurafloral.com</p>
+            </div>
+            <!-- Social Icons with Hover -->
+            <div style="margin-top: 10px;">
+              <h4 style="font-family: var(--font-serif); font-size: 18px; margin-bottom: 12px;">Follow Our Journey</h4>
+              <div class="social-icons" style="display: flex; gap: 16px;">
+                <a href="#" aria-label="Instagram"
+                  style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); transition: var(--transition); color: var(--text-primary);"
+                  onmouseover="this.style.borderColor='var(--color-primary)'; this.style.color='var(--color-primary)'; this.style.transform='translateY(-3px)';"
+                  onmouseout="this.style.borderColor='var(--border)'; this.style.color='var(--text-primary)'; this.style.transform='none';">
+                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.051.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z" />
+                  </svg>
+                </a>
+                <a href="#" aria-label="Pinterest"
+                  style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); transition: var(--transition); color: var(--text-primary);"
+                  onmouseover="this.style.borderColor='var(--color-primary)'; this.style.color='var(--color-primary)'; this.style.transform='translateY(-3px)';"
+                  onmouseout="this.style.borderColor='var(--border)'; this.style.color='var(--text-primary)'; this.style.transform='none';">
+                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M12 0C5.373 0 0 5.372 0 12c0 5.084 3.163 9.426 7.627 11.174-.105-.949-.2-2.405.042-3.441.218-.937 1.407-5.965 1.407-5.965s-.359-.719-.359-1.782c0-1.668.967-2.914 2.171-2.914 1.023 0 1.518.769 1.518 1.69 0 1.029-.655 2.568-.994 3.995-.283 1.194.599 2.169 1.777 2.169 2.133 0 3.772-2.249 3.772-5.495 0-2.873-2.064-4.882-5.012-4.882-3.414 0-5.418 2.561-5.418 5.207 0 1.031.397 2.138.893 2.738.098.119.112.224.083.345l-.333 1.36c-.053.22-.174.267-.402.161-1.499-.698-2.436-2.889-2.436-4.649 0-3.785 2.75-7.262 7.929-7.262 4.162 0 7.398 2.967 7.398 6.931 0 4.136-2.607 7.464-6.227 7.464-1.216 0-2.359-.631-2.75-1.378l-.748 2.853c-.271 1.043-1.002 2.35-1.492 3.146C9.57 23.812 10.763 24 12 24c6.627 0 12-5.373 12-12 0-6.628-5.373-12-12-12z" />
+                  </svg>
+                </a>
+                <a href="#" aria-label="Facebook"
+                  style="display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid var(--border); transition: var(--transition); color: var(--text-primary);"
+                  onmouseover="this.style.borderColor='var(--color-primary)'; this.style.color='var(--color-primary)'; this.style.transform='translateY(-3px)';"
+                  onmouseout="this.style.borderColor='var(--border)'; this.style.color='var(--text-primary)'; this.style.transform='none';">
+                  <svg width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+                    <path
+                      d="M22 12c0-5.52-4.48-10-10-10S2 6.48 2 12c0 4.84 3.44 8.87 8 9.8V15H8v-3h2V9.5C10 7.57 11.57 6 13.5 6H16v3h-2c-.55 0-1 .45-1 1v2h3v3h-3v6.95c4.56-.93 8-4.96 8-9.75z" />
+                  </svg>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right: Bespoke Form -->
+        <div>
+          <form class="premium-form">
+            <h3 style="font-family: var(--font-serif); font-size: 28px; margin-bottom: 30px;">Bespoke Floral Request
+            </h3>
+
+            <div class="form-group">
+              <label for="c-name">Full Name</label>
+              <input type="text" id="c-name" class="form-control" required>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label for="c-occasion">Occasion</label>
+                <select id="c-occasion" class="form-control">
+                  <option>Wedding Ceremony</option>
+                  <option>Anniversary / Romantic</option>
+                  <option>Birthday celebration</option>
+                  <option>Corporate Installation</option>
+                  <option>Sympathy / Solace</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="c-flowers">Preferred Stems</label>
+                <input type="text" id="c-flowers" class="form-control" placeholder="Roses, Peonies, Orchids...">
+              </div>
+            </div>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px;">
+              <div class="form-group">
+                <label for="c-budget">Budget Range</label>
+                <select id="c-budget" class="form-control">
+                  <option>$100 - $250</option>
+                  <option>$250 - $500</option>
+                  <option>$500 - $1,000</option>
+                  <option>$1,000+</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="c-date">Required Date</label>
+                <input type="date" id="c-date" class="form-control">
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="c-instructions">Special Instructions</label>
+              <textarea id="c-instructions" class="form-control" rows="4"
+                placeholder="Theme, favorite colors, or packaging details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%;">Submit Custom Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map Section -->
+  <section style="padding: 0 0 100px 0;">
+    <div class="container">
+      <div
+        style="width: 100%; height: 450px; border-radius: 16px; overflow: hidden; border: 1px solid var(--border); box-shadow: 0 10px 30px var(--shadow);">
+        <iframe
+          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2482.9078170243553!2d-0.12574042338166687!3d51.5149303718151!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x487604ccab376047%3A0x6b4c10c14c5c2d3a!2sCovent%20Garden%2C%20London%2C%20UK!5e0!3m2!1sen!2s!4v1700000000000!5m2!1sen!2s"
+          width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="logo" style="margin-bottom: 20px; color: #FFFBF8;">
+            <svg viewBox="0 0 24 24"
+              style="fill: #FFFBF8; width: 28px; height: 28px; margin-right: 12px; vertical-align: middle;">
+              <path
+                d="M12,2A10,10 0 0,0 2,12A10,10 0 0,0 22,12A10,10 0 0,0 12,2M12,4A2,2 0 0,1 14,6A2,2 0 0,1 12,8A2,2 0 0,1 10,6A2,2 0 0,1 12,4M12,18A2,2 0 0,1 10,16A2,2 0 0,1 12,14A2,2 0 0,1 14,16A2,2 0 0,1 12,18Z" />
+            </svg>
+            <span>L'Aura Floral</span>
+          </div>
+          <p>Experience the finest curated blossoms and premium gifts arranged by floral master designers.</p>
+        </div>
+        <div class="footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="shop.html">Shop Collection</a></li>
+            <li><a href="wedding-flowers.html">Wedding &amp; Events</a></li>
+            <li><a href="subscriptions.html">Flower Subscriptions</a></li>
+            <li><a href="seasonal-flowers.html">Seasonal Arrivals</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Boutique Info</h4>
+          <ul>
+            <li><a href="about.html">Our Heritage</a></li>
+            <li><a href="blog.html">Floral Journal</a></li>
+            <li><a href="contact.html">Bespoke Orders</a></li>
+            <li><a href="faq.html">Delivery &amp; Care FAQs</a></li>
+          </ul>
+        </div>
+        <div class="footer-links">
+          <h4>Connect</h4>
+          <ul>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="#">Pinterest</a></li>
+            <li><a href="#">Facebook</a></li>
+            <li><a href="login.html">My Account</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 L'Aura Floral. ThemeForest Elite Premium Template.</span>
+        <span>Made with love and passion.</span>
+      </div>
+    </div>
+  </footer>
+  <script src="assets/js/main.js"></script>
+</body>
+
+</html>
