@@ -192,6 +192,8 @@ header.scrolled {
 
 .btn-primary:hover {
   background-color: var(--color-primary);
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.2);
 }
 
 .btn-outline {
@@ -733,7 +735,8 @@ footer {
   }
 
   .delivery-content ul {
-    align-items: center;
+    align-items: flex-start;
+    text-align: left;
   }
 
   /* Stack express service grid to one column at 1024px and below */
@@ -807,7 +810,8 @@ footer {
   }
 
   .footer-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
   }
 
   .container {
@@ -1038,3 +1042,9 @@ body.no-scroll {
   overflow: hidden !important;
   height: 100vh !important;
 }
+.hero { transition: background-size 1.5s ease-out; }
+.hero:hover { background-size: 105%; }
+
+
+@media (max-width: 576px) { .footer-grid { grid-template-columns: 1fr; } }
+

@@ -21,3 +21,15 @@ body.dark-mode .premium-form {
   background: var(--bg-card);
   box-shadow: 0 15px 40px rgba(0, 0, 0, 0.5);
 }
+
+body.dark-mode .hero .btn-outline { background: rgba(0,0,0,0.6); color: #fff; border-color: rgba(255,255,255,0.7); }
+body.dark-mode .hero .btn-outline:hover { background: rgba(0,0,0,0.8); border-color: #fff; }
+
+
+/* Select Dropdown Arrow in Dark Mode */
+body.dark-mode select.form-control { background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='none' stroke='%23F2F5EE' stroke-linecap='round' stroke-linejoin='round' stroke-width='2' d='M2 5l6 6 6-6'/%3E%3C/svg%3E"); background-repeat: no-repeat; background-position: right 15px center; background-size: 16px 12px; -webkit-appearance: none; -moz-appearance: none; appearance: none; padding-right: 40px; }
+[dir="rtl"] body.dark-mode select.form-control { background-position: left 15px center; padding-right: 15px; padding-left: 40px; }
+
+
+body.dark-mode input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(1); }
+

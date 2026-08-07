@@ -26,3 +26,14 @@ body.rtl .card-tag {
   left: auto;
   right: 20px;
 }
+
+[dir="rtl"] .footer-brand { text-align: right; }
+[dir="rtl"] .footer-brand .logo-link { justify-content: flex-start; }
+
+
+[dir="rtl"] .footer-brand .logo { display: flex; align-items: center; justify-content: flex-start; }
+[dir="rtl"] .footer-brand .logo svg { margin-right: 0 !important; margin-left: 12px !important; }
+
+
+[dir="rtl"] .footer-brand .logo { justify-content: right !important; }
+
