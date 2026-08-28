@@ -118,15 +118,15 @@ header.scrolled {
   align-items: center;
   gap: 12px;
   font-family: var(--font-serif);
-  font-size: 24px;
+  font-size: 28px;
   font-weight: 600;
   letter-spacing: 1px;
 }
 
 .logo svg {
   fill: var(--color-primary);
-  width: 28px;
-  height: 28px;
+  width: 32px;
+  height: 32px;
 }
 
 .nav-menu {
